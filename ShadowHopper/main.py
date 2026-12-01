@@ -1,6 +1,6 @@
 import pygame as pg
-from classes import Character
-from light import Light
+from classes import Character, Light
+# from light import Light
 
 width = 1280
 height = 700
@@ -11,7 +11,7 @@ def main():   #subroutine that is the main game loop
     running = True
 
     player = Character("red", 20, width / 2, height / 2)
-    lightTest = Light(30, 100, "blue", 600, 700, 90)
+    lightTest = Light(100, 600, 700)
     dt = 0
 
     while running == True:
